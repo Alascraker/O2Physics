@@ -273,7 +273,7 @@ DECLARE_SOA_COLUMN(CascNegPhi, cascNegPhi, float);                 //! phi of th
 DECLARE_SOA_COLUMN(CascNegEta, cascNegEta, float);                 //! eta of the negative Lambda daughter track from the Xi cascade
 DECLARE_SOA_COLUMN(FlagMc, flagMc, int);                           //! MC matching flag for the selected charm hadron decay channel
 DECLARE_SOA_COLUMN(OriginMcRec, originMcRec, int);               //! flag for reconstruction level matching (1 for prompt, 2 for non-prompt)
-DECLARE_SOA_COLUMN(FlagMcResonance, flagMcResonance, int);         //! flag for a charm hadron from a Ds1(2536) or Ds2*(2573) decay chain (1: yes, 0: no)
+DECLARE_SOA_COLUMN(FlagMcResonance, flagMcResonance, int);       //! flag for a charm hadron from a Ds1(2536) or Ds2*(2573) decay chain (1: yes, 0: no)
 DECLARE_SOA_COLUMN(OriginMcGen, originMcGen, int);               //! flag for generator level matching (1 for prompt, 2 for non-prompt)
 DECLARE_SOA_COLUMN(IsCandidateSwapped, isCandidateSwapped, int); //! swapping of the prongs order (0 for Lc -> pkpi, 1 for Lc -> pikp)
 DECLARE_SOA_COLUMN(TrkPt, trkPt, float);                         //! Transverse momentum of associate femto particle
